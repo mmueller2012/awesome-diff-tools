@@ -75,6 +75,7 @@ Diff utilities to compare the content of PDF files.
 
 - [diff-pdf](https://vslavik.github.io/diff-pdf/) - Generates a PDF file with visually highlighted differences based on the input PDFs.
 - [DiffPDF](https://www.qtrac.eu/diffpdf.html) - Interactive GUI for comparing two PDF files.
+- [PdfWord](https://pdfwordtools.pages.dev/compare-pdf) - Free online PDF compare tool: side-by-side visual diff, overlay blend mode and red diff highlights, no signup, no watermark.
 
 ## Binary Data
 
