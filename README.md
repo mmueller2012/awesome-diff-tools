@@ -22,6 +22,7 @@ The most commonly used tools to display changes between two versions of a source
 
 - [GNU Diffutils](https://www.gnu.org/software/diffutils/) - Popular set of tools to compute unified diffs between files, supports two-way and three-way diffs.
 - [git (diff)](https://git-scm.com/) - Popular version control system, can compute unified diffs between commits, workings trees, branches, etc.
+- [iLoveDevTool Text Diff](https://www.ilovedevtool.com/en-US/tools/text-diff) - Online tool to compare two texts or code snippets side by side, highlighting added and removed lines. Free, no signup required.
 
 ### Semantic Diffs
 
