@@ -39,6 +39,7 @@ Wrappers that enhance the output of an existing diff tool.
 
 - [delta](https://github.com/dandavison/delta) - Pager for (git) diff, adds syntax highlighting, inline and side-by-side view, support for git blame and merge conflicts.
 - [diff-so-fancy](https://github.com/so-fancy/diff-so-fancy) - Pager for (git) diff, changes colors and highlights inline changes, various options to customize output format.
+- [DiffDeck](https://github.com/ParthJadhav/DiffDeck) - Opens Git diffs in a local browser view with inline comments and image comparisons.
 - [diffr](https://github.com/mookid/diffr) - Pager for git diff, changes colors and highlights inline changes.
 - [dunk](https://github.com/darrenburns/dunk) - Postprocesses the output of git diff to generate side-by-side diffs, supports syntax highlighting and highlights inline changes.
 - [git-split-diffs](https://github.com/banga/git-split-diffs) - Pager for (git) diff, displays changes like GitHub split diffs (side-by-side diffs) with syntax highlighting.
