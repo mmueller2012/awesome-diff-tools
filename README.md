@@ -75,6 +75,7 @@ Diff utilities to compare the content of PDF files.
 
 - [diff-pdf](https://vslavik.github.io/diff-pdf/) - Generates a PDF file with visually highlighted differences based on the input PDFs.
 - [DiffPDF](https://www.qtrac.eu/diffpdf.html) - Interactive GUI for comparing two PDF files.
+- [OneDiff](https://recursiveai.org/onediff/) - .NET library that compares PDFs and scans, reports moved, renumbered and changed clauses, and writes a redline PDF or marks on the original pages.
 
 ## Binary Data
 
