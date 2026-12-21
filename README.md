@@ -22,6 +22,7 @@ The most commonly used tools to display changes between two versions of a source
 
 - [GNU Diffutils](https://www.gnu.org/software/diffutils/) - Popular set of tools to compute unified diffs between files, supports two-way and three-way diffs.
 - [git (diff)](https://git-scm.com/) - Popular version control system, can compute unified diffs between commits, workings trees, branches, etc.
+- [Visual Diff Merge](https://github.com/migliori/visual-diff-merge) - Web-based side-by-side diff with syntax highlighting and interactive merge, self-hosted in PHP.
 
 ### Semantic Diffs
 
