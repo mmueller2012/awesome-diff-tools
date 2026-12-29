@@ -75,6 +75,7 @@ Diff utilities to compare the content of PDF files.
 
 - [diff-pdf](https://vslavik.github.io/diff-pdf/) - Generates a PDF file with visually highlighted differences based on the input PDFs.
 - [DiffPDF](https://www.qtrac.eu/diffpdf.html) - Interactive GUI for comparing two PDF files.
+- [Finaldeck Document Diff Checker](https://finaldeck.ai/compare/) - Browser-based tool to compare two versions of a PDF, Word or PowerPoint file, shows changed, added and removed passages and lists changed figures separately.
 
 ## Binary Data
 
