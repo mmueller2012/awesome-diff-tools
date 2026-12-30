@@ -90,6 +90,7 @@ Diff utilities that can compare the content of whole directories.
 
 - [WinMerge](https://winmerge.org) - Supports code (with syntax highlighting), text, image and CSV files.
 - [Meld](https://meldmerge.org/) - Supports text based files, also integrates with version control systems.
+- [Seamerge](https://www.seamerge.app/) - Native macOS app, supports code (with syntax highlighting), images and binary files, also does three-way merges as git mergetool.
 
 ## Contributing
 
