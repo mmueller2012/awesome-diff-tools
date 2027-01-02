@@ -88,6 +88,7 @@ Diff utilities to compare binary data.
 
 Diff utilities that can compare the content of whole directories.
 
+- [Kotej](https://kotej.app) - Online tool (also macOS and Linux) that compares folders and ZIP/JAR/WAR/EAR archives, including nested ones, without uploading them.
 - [WinMerge](https://winmerge.org) - Supports code (with syntax highlighting), text, image and CSV files.
 - [Meld](https://meldmerge.org/) - Supports text based files, also integrates with version control systems.
 
